@@ -1,0 +1,80 @@
+baseURL = "https://khalilelkaaki.me/"
+locale = "en"
+DefaultContentLanguage = "en"
+title = "Khalil El Kaaki"
+theme = "anatole"
+
+enableRobotsTXT = true
+enableEmoji = false
+summarylength = 30
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[params]
+  title = "Khalil El Kaaki"
+  author = "Khalil El Kaaki"
+  description = "Computer and Communications Engineering student at the American University of Beirut, graduating May 2027. Software testing, cloud infrastructure, and cybersecurity."
+  keywords = "Khalil El Kaaki, computer engineering, AUB, software engineering, cybersecurity, portfolio"
+  profilePicture = "images/profile.jpg"
+  images = ["images/profile.jpg"]
+  favicon = "favicons/"
+  mainSections = ["none"]
+  singleDateFormat = "Jan 2, 2006"
+  disableTitleCapitalization = true
+  doNotLoadAnimations = true
+
+  [params.mermaid]
+    enable = false
+
+  [[params.socialIcons]]
+    icon = "fa-brands fa-github"
+    title = "GitHub"
+    url = "https://github.com/kaaek"
+
+  [[params.socialIcons]]
+    icon = "fa-brands fa-linkedin"
+    title = "LinkedIn"
+    url = "https://www.linkedin.com/in/khalil-el-kaaki-446aa0284/"
+
+  [[params.socialIcons]]
+    icon = "fa-solid fa-envelope"
+    title = "Email"
+    url = "mailto:kwe07@mail.aub.edu"
+
+  [[params.socialIcons]]
+    icon = "fa-solid fa-file-pdf"
+    title = "CV (PDF)"
+    url = "/Khalil-El-Kaaki_CV.pdf"
+
+[menus]
+  [[menus.main]]
+    name = "About"
+    identifier = "home"
+    weight = 100
+    url = "/"
+  [[menus.main]]
+    name = "Experience"
+    identifier = "experience"
+    weight = 200
+    url = "/experience/"
+  [[menus.main]]
+    name = "Projects"
+    identifier = "projects"
+    weight = 300
+    url = "/projects/"
+  [[menus.main]]
+    name = "Education"
+    identifier = "education"
+    weight = 400
+    url = "/education/"
+  [[menus.main]]
+    name = "Skills"
+    identifier = "skills"
+    weight = 500
+    url = "/skills/"
+  [[menus.main]]
+    name = "Contact"
+    identifier = "contact"
+    weight = 600
+    url = "/contact/"
