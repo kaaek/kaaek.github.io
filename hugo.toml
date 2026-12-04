@@ -39,8 +39,13 @@ summarylength = 30
 
   [[params.socialIcons]]
     icon = "fa-solid fa-envelope"
-    title = "Email"
+    title = "University email"
     url = "mailto:kwe07@mail.aub.edu"
+
+  [[params.socialIcons]]
+    icon = "fa-regular fa-envelope"
+    title = "Personal email"
+    url = "mailto:khalil.el.kaaki@gmail.com"
 
   [[params.socialIcons]]
     icon = "fa-solid fa-file-pdf"
