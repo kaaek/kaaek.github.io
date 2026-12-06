@@ -1,18 +1,25 @@
 ---
 title: "About"
-description: "Khalil El Kaaki: senior Computer and Communications Engineering student at the American University of Beirut (graduating May 2027), working in software testing, cloud infrastructure, and cybersecurity."
+description: "Khalil El Kaaki: Computer and Communications Engineering student at the American University of Beirut (May 2027). I focus on cybersecurity, and my final year project attacks AI agents through MCP."
 ---
 
-I'm a senior Computer and Communications Engineering student at the American University of Beirut, graduating in May 2027.
+I'm a fourth-year Computer and Communications Engineering student at the American University of Beirut (AUB). I graduate in May 2027.
 
-I'm experienced in software testing, cloud infrastructure, and cybersecurity, and interested in applied engineering and research.
+My main focus is cybersecurity. I took two ethical hacking courses at AUB. We red-teamed Linux servers, DMZ networks and corporate Active Directory networks. We also wrote our own tools and malware, and we hid them from up-to-date antivirus software.
 
-I currently work as a Vehicular Communications Research Assistant at AUB and as a Software Engineering Intern at Murex. Previously I was a Software Engineering Intern at areeba. My projects range from Active Directory and Linux penetration-testing engagements to an offensive security tool suite and a two-tier AWS infrastructure built with Terraform.
+My final year project is a No-Box Tool-Description Poisoning Attack on MCP for AI Agents. MCP is the Model Context Protocol, which AI agents use to call tools. We test whether a poisoned tool description can make an agent pick the attacker's tool. We hope to publish the result at a conference. Read more on the [FYP page](/fyp/).
 
-- [Experience](/experience/): research and internships
-- [Projects](/projects/): security, cloud, and software projects, with source on [GitHub](https://github.com/kaaek)
-- [Education](/education/): coursework, GPA, and honors
+I also study security in theory. This term I am taking a graduate course on the theoretical foundations of security and privacy; my course project looks at website fingerprinting attacks on Tor users. In a quantum computing course, my project covers mutation testing for quantum circuits.
+
+I build software too. I interned as a software engineer at Murex and at areeba, where I used .NET, Spring Boot and Jenkins. I currently work as a teaching assistant for computer networks at AUB. I am also a research assistant on vehicular digital twins, and I am secretary of the AUB Cryptography Club.
+
+- [Highlights](/highlights/): my main achievements, with links
+- [FYP](/fyp/): my final year project
+- [Experience](/experience/): teaching, research and internships
+- [Projects](/projects/): security, cloud and software projects, with source on [GitHub](https://github.com/kaaek)
+- [Education](/education/): degree, diplomas, coursework and honors
 - [Skills](/skills/)
+- [Growth and next steps](/growth/): what I learned and where I am going
 - [Contact](/contact/)
 
 [Download my CV (PDF)](/Khalil-El-Kaaki_CV.pdf)

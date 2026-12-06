@@ -14,8 +14,8 @@ summarylength = 30
 [params]
   title = "Khalil El Kaaki"
   author = "Khalil El Kaaki"
-  description = "Computer and Communications Engineering student at the American University of Beirut, graduating May 2027. Software testing, cloud infrastructure, and cybersecurity."
-  keywords = "Khalil El Kaaki, computer engineering, AUB, software engineering, cybersecurity, portfolio"
+  description = "Computer and Communications Engineering student at the American University of Beirut, graduating May 2027. I focus on cybersecurity, offensive security and the security of AI agents."
+  keywords = "Khalil El Kaaki, computer engineering, AUB, software engineering, cybersecurity, AI agent security, MCP, portfolio"
   profilePicture = "images/profile.jpg"
   images = ["images/profile.jpg"]
   favicon = "favicons/"
@@ -23,6 +23,7 @@ summarylength = 30
   singleDateFormat = "Jan 2, 2006"
   disableTitleCapitalization = true
   doNotLoadAnimations = true
+  customCss = ["css/reflection.css"]
 
   [params.mermaid]
     enable = false
@@ -59,6 +60,16 @@ summarylength = 30
     weight = 100
     url = "/"
   [[menus.main]]
+    name = "Highlights"
+    identifier = "highlights"
+    weight = 110
+    url = "/highlights/"
+  [[menus.main]]
+    name = "FYP"
+    identifier = "fyp"
+    weight = 150
+    url = "/fyp/"
+  [[menus.main]]
     name = "Experience"
     identifier = "experience"
     weight = 200
@@ -78,6 +89,11 @@ summarylength = 30
     identifier = "skills"
     weight = 500
     url = "/skills/"
+  [[menus.main]]
+    name = "Growth"
+    identifier = "growth"
+    weight = 550
+    url = "/growth/"
   [[menus.main]]
     name = "Contact"
     identifier = "contact"

@@ -1,10 +1,13 @@
 ---
 title: "Skills"
-description: "Technical skills of Khalil El Kaaki: offensive security, programming, backend and DevOps tooling."
+description: "Technical skills of Khalil El Kaaki: offensive security, AI agent security, programming, backend and DevOps tooling."
 ---
 
 ## Offensive Security
 Active Directory attacks (Kerberoasting, AS-REP roasting, DCSync, BloodHound path analysis), Windows & Linux privilege escalation, web application exploitation, network attacks (ARP/DNS spoofing), post-exploitation, penetration test methodology & reporting (MITRE ATT&CK, CVSS)
+
+## AI Agent Security
+Model Context Protocol (MCP), tool-description poisoning, no-box threat modeling, red-teaming LLM agents, testbed design for agent attacks
 
 ## Programming & Scripting
 Python, C/C++, Java, C#, SQL, Bash, PowerShell
@@ -16,4 +19,4 @@ Python, C/C++, Java, C#, SQL, Bash, PowerShell
 English (Fluent), Arabic (Native)
 
 ## Interests
-Penetration Testing, Active Directory Security, Cryptography, Applied Research
+Cybersecurity, Offensive Security, AI Agent Security, Penetration Testing, Active Directory Security, Cryptography, Applied Research
