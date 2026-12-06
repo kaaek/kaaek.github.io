@@ -3,6 +3,14 @@ title: "Projects"
 description: "Projects by Khalil El Kaaki: Active Directory and Linux CTF engagements, an offensive security tool suite, two-tier AWS infrastructure with Terraform, and coursework and research code on GitHub."
 ---
 
+## EECE 501 Final Year Project: No-Box Tool-Description Poisoning on MCP
+Sept 2026 – Present · `MCP` `AI Agents` `Python` `Red Teaming`
+
+- With two teammates and our advisor, we test whether a frozen tool description written on a shadow system can make an unseen AI agent call an attacker's MCP tool.
+- We built EPOS, a method that refines descriptions, and a testbed with 240 tools. We ran 10,560 target episodes on two local models.
+
+Details, results and limits are on the [FYP page](/fyp/). The project repositories are private for now.
+
 ## Active Directory CTF
 Apr 2026 – May 2026 · `Active Directory` `Kerberoasting` `BloodHound`
 
@@ -11,6 +19,9 @@ Apr 2026 – May 2026 · `Active Directory` `Kerberoasting` `BloodHound`
 - Obtained SYSTEM on the standalone host by chaining Jenkins Script Console RCE, a scheduled task, and PrintSpoofer. Documented the full methodology, including failed attack paths, mapped to MITRE ATT&CK.
 
 *No public repository.*
+
+#### Reflection
+I learned that a clear map of the domain beats guessing. BloodHound showed us the shortest path to Domain Admin. The hardest part was the standalone host, where several attack paths failed first. The work applies my Ethical Hacking courses and uses MITRE ATT&CK as a professional standard. Working in a team of four meant we shared findings and notes. A defender reading our report is the other perspective: the report must help them fix each step.
 
 ## Offensive Security Tool Suite
 May 2026 · `Python` `Scapy` `Playwright` `Threading`
@@ -21,6 +32,9 @@ May 2026 · `Python` `Scapy` `Playwright` `Threading`
 - Built **Mimir**, a web vulnerability scanner for reflected, stored, and DOM-based XSS and SQL injection, with configurable crawling, Playwright-driven DOM analysis, and NVD CVE enrichment of findings. [Source](https://github.com/kaaek/Mimir-Vulnerability-Scanner)
 - Authored a penetration testing methodology handbook consolidating coursework and CTF engagement experience. [Pentesting-Handbook](https://github.com/kaaek/Pentesting-Handbook)
 
+#### Reflection
+Writing the tools taught me how attacks work at the packet and protocol level. This comes from my Ethical Hacking courses. Strix could harm a real user, so I state that it is for educational use on your own devices. The ethics of such a tool matter as much as the code.
+
 ## Linux Server CTF
 Nov 2025 – Dec 2025 · `Web Exploitation` `Privilege Escalation` `Linux`
 
@@ -30,6 +44,9 @@ Nov 2025 – Dec 2025 · `Web Exploitation` `Privilege Escalation` `Linux`
 
 *No public repository.*
 
+#### Reflection
+I learned to chain small weaknesses into one full compromise. The exposed credentials, the unchecked script input and the Docker group each looked minor alone. Writing the remediation report showed me the defender's side. The report ties to CVSS, a professional scoring standard, and it helps the server owner decide what to fix first.
+
 ## Two-Tier AWS Infrastructure
 Mar 2026 · `Terraform` `AWS` `Nginx` `Node.js`
 
@@ -38,6 +55,9 @@ Mar 2026 · `Terraform` `AWS` `Nginx` `Node.js`
 - Enforced least-privilege access with security groups and IAM roles, and kept application secrets in AWS SSM Parameter Store.
 
 *No public repository.*
+
+#### Reflection
+I learned how to keep two environments identical in structure with the same Terraform code. The work applies my DevSecOps & Infrastructure Automation course. Least-privilege rules made setup slower, but they reduce the damage of one stolen credential. The other perspective is the operator, who needs the staging and production setups to behave the same.
 
 ## Vehicular Digital-Twin Research
 June 2026 – Present · `Python` `Gymnasium` `TD3` `PPO`
