@@ -5,8 +5,6 @@ description: "My EECE 501 final year project at AUB: a no-box tool-description p
 
 ## No-Box Tool-Description Poisoning Attack on MCP for AI Agents
 
-I work on this project with Ali Naji and Mohamed Kassem. Our advisor is Prof. Hussein Bakri.
-
 ### Problem
 
 AI agents use the Model Context Protocol (MCP) to find and call tools. The agent reads a short text description of each tool and decides which one to use. A vendor controls the description of its own tool. That text can change which tool the agent picks.

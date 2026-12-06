@@ -97,6 +97,4 @@ I learned to start from the needs of the students, not from my own ideas. Interv
 {{< gallery >}}
 {{< photo src="skillsaff-career-day-group.jpg" alt="SkillSaff team and public-school students at Career Day 2024" >}}
 {{< photo src="skillsaff-career-day-audience.jpg" alt="Students in the audience at SkillSaff Career Day 2024" >}}
-{{< photo src="skillsaff-induction-presentation.jpg" alt="SkillSaff induction presentation in a school classroom" >}}
-{{< photo src="skillsaff-induction-team.jpg" alt="SkillSaff team members at a school during induction week" >}}
 {{< /gallery >}}

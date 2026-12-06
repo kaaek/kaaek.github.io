@@ -16,7 +16,7 @@ In a four-member team, I took part in a black-box test of an Active Directory do
 I took part in Lebanon CTF 2026, organized by Semicolon Academy. Our team ranked 6th.
 
 {{< gallery layout="stack" >}}
-{{< photo src="ctf-lebanon-2026-banner.jpg" alt="At the Lebanon CTF 2026 final in front of the event banner" >}}
+{{< photo class="photo-third" src="ctf-lebanon-2026-banner.jpg" alt="At the Lebanon CTF 2026 final in front of the event banner" >}}
 {{< photo src="ctf-lebanon-2026-standings.jpg" alt="Lebanon CTF 2026 standings table showing the top six teams" >}}
 {{< /gallery >}}
 
