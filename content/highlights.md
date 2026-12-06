@@ -1,6 +1,6 @@
 ---
 title: "Highlights"
-description: "Highlights of Khalil El Kaaki's work: honors list, CTF engagements, security tools, research, Murex testing and the EECE 501 final year project."
+description: "Highlights of Khalil El Kaaki's work: honors list, CTF engagements, security tools, research, Murex testing and the final year project."
 ---
 
 Each item links to an artifact that opens for any visitor.
@@ -13,6 +13,14 @@ I made the Honors List in Spring 2025-26 with a 3.73/4.00 GPA. See [Education](/
 
 ## Two penetration-test engagements
 In a four-member team, I took part in a black-box test of an Active Directory domain and one of a Linux web server. See [Active Directory CTF](/projects/#active-directory-ctf) and [Linux Server CTF](/projects/#linux-server-ctf).
+
+## Lebanon CTF 2026
+I took part in Lebanon CTF 2026, organized by Semicolon Academy. Our team ranked 6th.
+
+{{< gallery >}}
+{{< photo src="ctf-lebanon-2026-banner.jpg" alt="At the Lebanon CTF 2026 final in front of the event banner" >}}
+{{< photo src="ctf-lebanon-2026-standings.jpg" alt="Lebanon CTF 2026 standings table showing the top six teams" >}}
+{{< /gallery >}}
 
 ## Security tools I built
 I wrote [Loki](https://github.com/kaaek/Loki-DNS-Spoofer) (ARP/DNS spoofing), [Icepick](https://github.com/kaaek/Icepick-Directory-Buster) (content discovery), [Strix](https://github.com/kaaek/Strix-Keylogger) (a keylogger for education) and [Mimir](https://github.com/kaaek/Mimir-Vulnerability-Scanner) (a web vulnerability scanner). I also wrote a [Pentesting Handbook](https://github.com/kaaek/Pentesting-Handbook).

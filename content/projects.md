@@ -3,11 +3,11 @@ title: "Projects"
 description: "Projects by Khalil El Kaaki: Active Directory and Linux CTF engagements, an offensive security tool suite, two-tier AWS infrastructure with Terraform, and coursework and research code on GitHub."
 ---
 
-## EECE 501 Final Year Project: No-Box Tool-Description Poisoning on MCP
+## No-Box Tool-Description Poisoning on MCP
 Sept 2026 – Present · `MCP` `AI Agents` `Python` `Red Teaming`
 
-- With two teammates and our advisor, we test whether a frozen tool description written on a shadow system can make an unseen AI agent call an attacker's MCP tool.
-- We built EPOS, a method that refines descriptions, and a testbed with 240 tools. We ran 10,560 target episodes on two local models.
+- With two teammates and our advisor, we test whether a fixed tool description written on a shadow system can make an unseen AI agent call an attacker's MCP tool.
+- We built Execution-Probability Optimization in the Shadow (EPOS), a method that refines descriptions, and a testbed with 240 tools. We ran 10,560 target episodes on two local models.
 
 Details, results and limits are on the [FYP page](/fyp/). The project repositories are private for now.
 
@@ -54,7 +54,7 @@ Mar 2026 · `Terraform` `AWS` `Nginx` `Node.js`
 - Fronted private Node.js/Express microservices with a public ALB and Nginx reverse proxy, load-balancing the backend tier through an internal ALB.
 - Enforced least-privilege access with security groups and IAM roles, and kept application secrets in AWS SSM Parameter Store.
 
-*No public repository.*
+[Source](https://github.com/kaaek/Terraform-Challenge)
 
 #### Reflection
 I learned how to keep two environments identical in structure with the same Terraform code. The work applies my DevSecOps & Infrastructure Automation course. Least-privilege rules made setup slower, but they reduce the damage of one stolen credential. The other perspective is the operator, who needs the staging and production setups to behave the same.
@@ -69,7 +69,7 @@ Further public repositories, described as on their GitHub pages:
 
 - **[Flavors](https://github.com/kaaek/Flavors)** (`Java`): web app that connects F&B brands to food bloggers: offer collaborations to creators for marketing campaigns, pay via escrow, and measure ROI instead of guessing it.
 - **[Space-Mission-Control-Data-Warehouse](https://github.com/kaaek/Space-Mission-Control-Data-Warehouse)** (`PL/pgSQL`): course project for Database Systems containing OLTP and OLAP databases for space agencies.
-- **[MCP-demo](https://github.com/kaaek/MCP-demo)** (`Python`): MCP server Python project consisting of general tools with varying levels of access and agency: query APIs, manage a SQLite db, and network operations for network and security research.
+- **[FastMCP-demo-server](https://github.com/kaaek/FastMCP-demo-server)** (`Python`): MCP server Python project consisting of general tools with varying levels of access and agency: query APIs, manage a SQLite db, and network operations for network and security research.
 - **[Card-Management-System](https://github.com/kaaek/Card-Management-System)** (`Java` `Spring Boot` `PostgreSQL`): backend-focused API-based Card Management System for a fin-tech company, managing Card, Account, and Transaction entities through a RESTful API.
 - **[Library-Management-System](https://github.com/kaaek/Library-Management-System)** (`Java` `Spring Boot`): Spring Boot microservice for a library with CRUD operations for books, authors, borrowers, and borrowing transactions, using DTOs, logging, and validation.
 - **[xv6-extended](https://github.com/kaaek/xv6-extended)** (`C`): extending xv6's functionality for CMPS 240 - Operating Systems at the American University of Beirut.

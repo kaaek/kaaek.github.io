@@ -14,7 +14,7 @@ description: "Education of Khalil El Kaaki: Computer and Communications Engineer
 
 ### How my courses connect to my work
 
-- Ethical Hacking I & II: the [Active Directory](/projects/#active-directory-ctf) and [Linux server](/projects/#linux-server-ctf) CTFs, and my [security tools](/projects/#offensive-security-tool-suite).
+- Ethical Hacking I & II: my [final year project](/fyp/), the [Active Directory](/projects/#active-directory-ctf) and [Linux server](/projects/#linux-server-ctf) CTFs, and my [security tools](/projects/#offensive-security-tool-suite).
 - DevSecOps & Infrastructure Automation: the [two-tier AWS project](/projects/#two-tier-aws-infrastructure).
 - Software Engineering: my testing work at Murex.
 - Computer Network Modelling & Optimization: my vehicular communications research.

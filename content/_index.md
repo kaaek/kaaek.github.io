@@ -5,11 +5,11 @@ description: "Khalil El Kaaki: Computer and Communications Engineering student a
 
 I'm a fourth-year Computer and Communications Engineering student at the American University of Beirut (AUB). I graduate in May 2027.
 
-My main focus is cybersecurity, and I want to build my career in it. I took two ethical hacking courses at AUB. We red-teamed Linux servers, DMZ networks and corporate Active Directory networks. We also wrote our own tools and malware, and we hid them from up-to-date antivirus software.
+My main focus is cybersecurity. I took two ethical hacking courses at AUB. We red-teamed Linux servers, DMZ networks and corporate Active Directory networks. We also wrote our own tools and malware, and we hid them from up-to-date antivirus software.
 
-My final year project (EECE 501) is a No-Box Tool-Description Poisoning Attack on MCP for AI Agents. MCP is the Model Context Protocol, which AI agents use to call tools. We test whether a poisoned tool description can make an agent pick the attacker's tool. We hope to publish the result at a conference. The project is now in its final-report stage. Read more on the [FYP page](/fyp/).
+My final year project is a No-Box Tool-Description Poisoning Attack on MCP for AI Agents. MCP is the Model Context Protocol, which AI agents use to call tools. We test whether a poisoned tool description can make an agent pick the attacker's tool. We hope to publish the result at a conference. Read more on the [FYP page](/fyp/).
 
-I also study security in theory. This term I take a graduate course on the theoretical foundations of security and privacy; my course project looks at website fingerprinting attacks on Tor users. In a quantum computing course, my project covers mutation testing for quantum circuits.
+I also study security in theory. This term I am taking a graduate course on the theoretical foundations of security and privacy; my course project looks at website fingerprinting attacks on Tor users. In a quantum computing course, my project covers mutation testing for quantum circuits.
 
 I build software too. I interned as a software engineer at Murex and at areeba, where I used .NET, Spring Boot and Jenkins. I currently work as a teaching assistant for computer networks at AUB. I am also a research assistant on vehicular digital twins, and I am secretary of the AUB Cryptography Club.
 

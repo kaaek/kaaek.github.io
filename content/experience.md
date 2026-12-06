@@ -35,6 +35,13 @@ I learned that a model is only useful if its results hold when the inputs change
 #### Reflection
 The club puts me next to students who share my interest in security. The events cover both practice and policy. The Chat Control panel showed me that security choices also affect privacy and society.
 
+{{< gallery >}}
+{{< photo src="crypto-club-security-talk.jpg" alt="Group photo after a security talk hosted by the AUB Cryptography Club" >}}
+{{< photo src="crypto-club-fair.jpg" alt="AUB Cryptography Club members at the club fair" >}}
+{{< photo src="crypto-club-linux-101-a.jpg" alt="Speaker teaching the Linux 101 workshop to a full classroom" >}}
+{{< photo src="crypto-club-linux-101-b.jpg" alt="Students following the Linux 101 workshop on their laptops" >}}
+{{< /gallery >}}
+
 ## Internships
 
 ### Software Engineering Intern, Murex
@@ -59,7 +66,7 @@ I learned how to test code that depends on outside systems. Mocks and in-memory 
 `Java` `Spring Boot` `OpenFeign` `Microservices`
 
 #### Reflection
-This internship lasted one month, so I had to learn Spring Boot quickly. I learned how services call each other and how an API change affects its callers. The OpenFeign work showed me that one service depends on the contract of another.
+This internship lasted one month. It was my first software engineering experience ever, two years before my software engineering course at university. Learning Spring Boot directly in industry was an illuminating experience. I learned how services call each other and how an API change affects its callers. The OpenFeign work showed me that one service depends on the contract of another.
 
 ## Tutoring and community
 
@@ -81,3 +88,10 @@ I learned to explain a topic at the level of a ninth grader. Teaching four class
 
 #### Reflection
 I learned to start from the needs of the students, not from my own ideas. Interviews with stakeholders shaped what we built. The students we served were the main perspective that mattered.
+
+{{< gallery >}}
+{{< photo src="skillsaff-career-day-group.jpg" alt="SkillSaff team and public-school students at Career Day 2024" >}}
+{{< photo src="skillsaff-career-day-audience.jpg" alt="Students in the audience at SkillSaff Career Day 2024" >}}
+{{< photo src="skillsaff-induction-presentation.jpg" alt="SkillSaff induction presentation in a school classroom" >}}
+{{< photo src="skillsaff-induction-team.jpg" alt="SkillSaff team members at a school during induction week" >}}
+{{< /gallery >}}

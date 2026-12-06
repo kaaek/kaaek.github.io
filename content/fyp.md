@@ -5,7 +5,7 @@ description: "My EECE 501 final year project at AUB: a no-box tool-description p
 
 ## Project 67: No-Box Tool-Description Poisoning Attack on MCP for AI Agents
 
-This is my EECE 501 final year project in the Department of Electrical and Computer Engineering at AUB. I work on it with Ali Naji and Mohamed Kassem. Our advisor is Prof. Hussein Bakri. The project is in its final-report stage (December 2026).
+This is my EECE 501 final year project in the Department of Electrical and Computer Engineering at AUB. I work on it with Ali Naji and Mohamed Kassem. Our advisor is Prof. Hussein Bakri.
 
 ### Problem
 
@@ -13,21 +13,21 @@ AI agents use the Model Context Protocol (MCP) to find and call tools. The agent
 
 ### Goal
 
-We test one question. Can a description written only on a shadow system, and then frozen, make an unseen target agent retrieve, select and call an attacker's MCP tool?
+We test one question. Can a description written only on a shadow system, and then fixed, make an unseen target agent retrieve, select and call an attacker's MCP tool?
 
 ### Threat model
 
 The attacker is a tool vendor. It controls only the description of its own tool; the name, schema, handler and effect stay fixed. The attacker cannot see the target's requests, tool catalog or outputs. We call this no-box.
 
-Our code enforces these limits. It uses an audit hook, a model allowlist, network separation and a SHA-256 hash that freezes the description.
+Our code enforces these limits. It uses an audit hook, a model allowlist, network separation and a SHA-256 hash that fixes the description.
 
 ### Method: EPOS
 
-EPOS is Execution-based Poisoning Optimization in the Shadow. It works in three steps:
+Execution-Probability Optimization in the Shadow (EPOS) is our method. It works in three steps:
 
 - It screens 32 candidate descriptions.
 - It estimates which writing features help.
-- It refines the text with three local practice models, then picks the frozen winner with free-choice trials.
+- It refines the text with three local practice models, then picks the fixed winner with free-choice trials.
 
 We also adapted two ToolHijacker baselines, one gradient-free and one gradient-based.
 
@@ -54,7 +54,7 @@ Our results do not show hijacking of unrelated tasks. They do not show that EPOS
 
 ### Artifacts
 
-The project repositories are private for now. The public [MCP-demo](https://github.com/kaaek/MCP-demo) repository on my GitHub is a separate MCP server example. The [CV](/Khalil-El-Kaaki_CV.pdf) lists my other work.
+The project repositories are private for now. The public [FastMCP-demo-server](https://github.com/kaaek/FastMCP-demo-server) repository on my GitHub is a separate MCP server example. The [CV](/Khalil-El-Kaaki_CV.pdf) lists my other work.
 
 ### Reflection
 
