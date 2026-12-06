@@ -1,1 +1,1 @@
-<div class="gallery{{ if eq (.Get "layout") "stack" }} gallery--stack{{ end }}">{{ .Inner }}</div>
+<div class="gallery{{ with .Get "layout" }} gallery--{{ . }}{{ end }}">{{ .Inner }}</div>

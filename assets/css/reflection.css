@@ -30,3 +30,10 @@
 .fyp-figure img { display: block; width: 100%; max-width: 100%; height: auto; background: #fff; border-radius: 4px; }
 .fyp-figure figcaption { margin-top: 0.5em; font-size: 0.88em; opacity: 0.85; }
 .gallery--stack img.photo-third { flex: 0 0 33%; width: 33%; min-width: 220px; max-width: 100%; height: auto; }
+.gallery--row { flex-wrap: nowrap; }
+.gallery--row img { flex: 1 1 0; min-width: 0; }
+.gallery--row img:nth-child(2) { flex-grow: 2; }
+@media (max-width: 600px) {
+  .gallery--row { flex-wrap: wrap; }
+  .gallery--row img, .gallery--row img:nth-child(2) { flex: 1 1 100%; }
+}
