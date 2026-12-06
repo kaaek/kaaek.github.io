@@ -32,7 +32,8 @@
 .gallery--stack img.photo-third { flex: 0 0 33%; width: 33%; min-width: 220px; max-width: 100%; height: auto; }
 .gallery--row { flex-wrap: nowrap; align-items: flex-start; }
 .gallery--row img { flex: 0 0 calc((100% - 8px) / 3); width: calc((100% - 8px) / 3); min-width: 0; }
+.gallery--row img:nth-child(2) { flex-basis: calc((100% - 8px) / 2); width: calc((100% - 8px) / 2); max-width: 100%; }
 @media (max-width: 600px) {
   .gallery--row { flex-wrap: wrap; }
-  .gallery--row img { flex: 1 1 100%; width: 100%; }
+  .gallery--row img, .gallery--row img:nth-child(2) { flex: 1 1 100%; width: 100%; }
 }
