@@ -3,10 +3,8 @@ title: "Highlights"
 description: "Highlights of Khalil El Kaaki's work: honors list, CTF engagements, security tools, research, Murex testing and the final year project."
 ---
 
-Each item links to an artifact that opens for any visitor.
-
 ## Final year project on AI agent security
-My EECE 501 project tests a no-box attack on MCP tool descriptions. We ran 10,560 test episodes. See the [FYP page](/fyp/).
+My final year project tests a no-box attack on MCP tool descriptions. We ran 10,560 test episodes. See the [FYP page](/fyp/).
 
 ## Faculty of Engineering Honors List
 I made the Honors List in Spring 2025-26 with a 3.73/4.00 GPA. See [Education](/education/).
@@ -17,7 +15,7 @@ In a four-member team, I took part in a black-box test of an Active Directory do
 ## Lebanon CTF 2026
 I took part in Lebanon CTF 2026, organized by Semicolon Academy. Our team ranked 6th.
 
-{{< gallery >}}
+{{< gallery layout="stack" >}}
 {{< photo src="ctf-lebanon-2026-banner.jpg" alt="At the Lebanon CTF 2026 final in front of the event banner" >}}
 {{< photo src="ctf-lebanon-2026-standings.jpg" alt="Lebanon CTF 2026 standings table showing the top six teams" >}}
 {{< /gallery >}}

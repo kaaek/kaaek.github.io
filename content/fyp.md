@@ -3,9 +3,9 @@ title: "FYP"
 description: "My EECE 501 final year project at AUB: a no-box tool-description poisoning attack on MCP for AI agents. Problem, threat model, method (EPOS), testbed, results and limits."
 ---
 
-## Project 67: No-Box Tool-Description Poisoning Attack on MCP for AI Agents
+## No-Box Tool-Description Poisoning Attack on MCP for AI Agents
 
-This is my EECE 501 final year project in the Department of Electrical and Computer Engineering at AUB. I work on it with Ali Naji and Mohamed Kassem. Our advisor is Prof. Hussein Bakri.
+I work on this project with Ali Naji and Mohamed Kassem. Our advisor is Prof. Hussein Bakri.
 
 ### Problem
 
@@ -50,16 +50,17 @@ The result depends on the model. EPOS reached 83.0% on Qwen and 11.3% on Granite
 
 ### Limits
 
-Our results do not show hijacking of unrelated tasks. They do not show that EPOS beats every method, and they do not show credential theft or a policy bypass. The raw traces behind the HTML results were not supplied for the report revision I checked.
+Our results do not show hijacking of unrelated tasks. They do not show that EPOS beats every method, and they do not show credential theft or a policy bypass.
 
 ### Artifacts
 
 The project repositories are private for now. The public [FastMCP-demo-server](https://github.com/kaaek/FastMCP-demo-server) repository on my GitHub is a separate MCP server example. The [CV](/Khalil-El-Kaaki_CV.pdf) lists my other work.
 
-### Reflection
+{{< reflection >}}
 
 I learned to separate what an attack controls from what it only observes. We enforce the no-box rules in code, so they must be exact. The hardest part was model dependence: the same description worked well on one model and poorly on another.
 
 This project connects to my Ethical Hacking courses and to the Software Engineering course. We use a threat model and a repeatable testbed, as in a penetration test. We state our limits next to our results, as a security report should.
 
 Other people have a stake here. Users who trust an agent could be harmed by a poisoned description. This is why our demo is harmless and labelled.
+{{< /reflection >}}

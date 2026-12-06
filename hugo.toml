@@ -23,6 +23,7 @@ summarylength = 30
   singleDateFormat = "Jan 2, 2006"
   disableTitleCapitalization = true
   doNotLoadAnimations = true
+  customCss = ["css/reflection.css"]
 
   [params.mermaid]
     enable = false
