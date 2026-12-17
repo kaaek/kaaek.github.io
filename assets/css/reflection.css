@@ -46,3 +46,12 @@
   .figure-row { flex-direction: column; }
   .figure-row .project-figure { width: 100%; }
 }
+/* Technology and concept tags: each tag is one unit with a clear gap */
+p > code, li > code {
+  display: inline-block;
+  margin: 0.15em 0.35em 0.15em 0;
+  padding: 0.05em 0.5em;
+  border: 1px solid rgba(127, 127, 127, 0.45);
+  border-radius: 4px;
+  line-height: 1.5;
+}
