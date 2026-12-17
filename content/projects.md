@@ -73,9 +73,10 @@ Nov 2026 – Dec 2026 · `Python` `PennyLane` `Quantum Software Testing`
 - The key finding: the mixed-basis setting matters more than the shots predictor. At 100 shots per setting, the best mixed setting of each mutant reached 98.1% of the killable mutants. Z alone reached 60.7%.
 - We also predicted how many shots a test needs. The prediction was within a factor of two of the measured count in 98.9% of 32,691 cases.
 
+{{< figure-row >}}
 {{< figure-project src="quantum-mutant-classes.png" alt="Bar chart of mutants per circuit, split by the class of measurement that detects them" caption="Mutants per circuit, by the settings that catch them. The mixed-basis-only mutants sit in three circuits." >}}
-
 {{< figure-project src="quantum-setting-grid.png" alt="Grid showing the share of the 95 cluster-circuit mutants killed by each of 81 measurement settings" caption="Share of the 95 mixed-basis-only mutants in the four-qubit cluster circuit that each of the 81 settings kills." >}}
+{{< /figure-row >}}
 
 All 122 mixed-basis-only mutants sit in three circuits: the cluster circuit (95), the GHZ circuit with a phase gate (18) and the Bell circuit with a phase gate (9). 120 of them come from the insert operator and 2 from the flip-angle operator. These counts only describe our data.
 
@@ -85,7 +86,7 @@ The professor saw the mixed-basis result as the main finding. He asked us to ext
 
 [Source](https://github.com/kaaek/qmutation-impl)
 
-## Website Fingerprinting on Tor, Measured in Bits
+## Deep Fingerprinting in Bits: What an Eavesdropper Gains Beyond Accuracy
 Nov 2026 – Dec 2026 · `Python` `PyTorch` `Information Theory` `Tor`
 
 - I measured how much an eavesdropper learns from encrypted Tor traffic. The eavesdropper sees only packet directions. The attack is Deep Fingerprinting, a neural network that guesses the visited site.
@@ -95,7 +96,7 @@ Nov 2026 – Dec 2026 · `Python` `PyTorch` `Information Theory` `Tor`
 - Walkie-Talkie cut the attack's accuracy to 49.27%, yet the trace still gave at least 5.60 bits. Of the two defenses I tested, it was the best, and it hid at most 1.04 of 6.64 bits.
 - In the open world, precision fell from 98.84% to 47.99% as unmonitored visits grew 100 times. Maximal leakage stayed at 6.64 bits.
 
-{{< figure-project src="tor-defended-leakage.png" alt="Bar chart of leakage bounds in bits for no defense, WTF-PAD, adaptive Walkie-Talkie and naive Walkie-Talkie, with a line at 6.64 bits" caption="Leakage bounds in bits for each defense. The Walkie-Talkie bars stay near 5.6 of 6.64 bits." >}}
+{{< figure-project width="80%" src="tor-defended-leakage.png" alt="Bar chart of leakage bounds in bits for no defense, WTF-PAD, adaptive Walkie-Talkie and naive Walkie-Talkie, with a line at 6.64 bits" caption="Leakage bounds in bits for each defense. The Walkie-Talkie bars stay near 5.6 of 6.64 bits." >}}
 
 I built both defenses myself as approximations on packet directions without timestamps. They are not the original tools, so these numbers do not prove anything about the real defenses. A stronger attacker could only raise the lower bounds.
 
@@ -111,21 +112,20 @@ Oct 2026 – Dec 2026 · `PostgreSQL` `SQL` `ETL` `Metabase` `pgAdmin`
 - Each mart has a read-only role, and I wrote 13 OLAP queries with ROLLUP, CUBE and window functions.
 - I built a Metabase dashboard on the operations mart and used pgAdmin to inspect and test the database.
 
-{{< figure-project src="dw-constellation.png" alt="Star-schema diagram with two fact tables, telemetry and contact pass, sharing four conformed dimensions" caption="Two fact tables share four conformed dimensions, so one query can combine telemetry and ground contacts." >}}
-
+{{< figure-row >}}
 {{< figure-project src="dw-star-telemetry.png" alt="Star schema for telemetry readings with date, time of day, orbit and spacecraft dimensions" caption="Star schema for telemetry readings." >}}
-
 {{< figure-project src="dw-star-contact.png" alt="Star schema for ground-station contact passes" caption="Star schema for contact passes." >}}
+{{< /figure-row >}}
 
+{{< figure-row >}}
 {{< figure-project src="dw-mart-operations.png" alt="Data mart diagram with a daily telemetry fact table and spacecraft, date and orbit dimensions" caption="The operations data mart." >}}
-
 {{< figure-project src="dw-mart-communications.png" alt="Data mart diagram with a contact-pass fact table and spacecraft, date, time of day and ground-station dimensions" caption="The communications data mart." >}}
+{{< /figure-row >}}
 
+{{< figure-row >}}
 {{< figure-project src="dw-dashboard.jpg" alt="Dark-theme Metabase executive dashboard with number cards and charts" caption="Metabase dashboard on the operations mart." >}}
-
 {{< figure-project src="dw-reconciliation.jpg" alt="pgAdmin result of the reconciliation view with seven rows, all marked MATCH" caption="Seven checks compare the source with the warehouse. All seven match once rejected rows are counted." >}}
-
-{{< figure-project src="dw-scd2-history.jpg" alt="pgAdmin query result showing old and new versions of spacecraft rows" caption="When a spacecraft changes status, the old row closes and a new one opens." >}}
+{{< /figure-row >}}
 
 [Source](https://github.com/kaaek/Space-Mission-Control-Data-Warehouse)
 
@@ -142,13 +142,34 @@ Research done as a Research Assistant at AUB (see [Experience](/experience/)). I
 
 [Source](https://github.com/kaaek/Roadside-Digital-Twin-TD3-Sync)
 
+## Flavors: Brand and Creator Marketplace
+Oct 2026 – Dec 2026 · `Java` `Spring Boot` `React` `PostgreSQL` `RabbitMQ` `Kubernetes`
+
+- Flavors is a web app where restaurants pay food creators to post about them, and see what they got back. An admin approves every creator. Brands search creators by food, city, followers, engagement, price and past ROI.
+- The brand pays up front, and Flavors holds the money in escrow. The creator is paid only after the brand approves the proof of delivery.
+- Each campaign comes with a follower offer. A diner claims a personal QR code, the cashier scans it, and the brand sees revenue, cost and ROI.
+- In a team of six, I designed and led the move from one application to eight Spring Boot services behind an Nginx gateway. They talk over HTTP and RabbitMQ events.
+- I designed the money flow for escrow, refunds, disputes and cancellation around a RabbitMQ transactional outbox and inbox.
+- I specified login with short-lived JWT tokens and public keys, a test for package boundaries, and release-blocking race and contract tests.
+- I reviewed and merged teammates' pull requests, ran sprints on Jira and led standups.
+
+{{< figure-row >}}
+{{< figure-project src="flavors-landing.png" alt="Flavors landing page" caption="The landing page." >}}
+{{< figure-project src="flavors-creator-search.png" alt="Creator search page with filters and a list of verified creators" caption="A brand searches verified creators." >}}
+{{< /figure-row >}}
+
+{{< figure-row >}}
+{{< figure-project src="flavors-campaign-escrow.png" alt="Campaign page showing the payment held in escrow" caption="The campaign page, with the payment held in escrow." >}}
+{{< figure-project src="flavors-offer-qr-mobile.png" alt="Phone screen showing a diner's personal QR code for an offer" caption="A diner shows a personal QR code at the till." >}}
+{{< /figure-row >}}
+
+The screenshots show demo data with invented names, and payments use a demo gateway.
+
+[Source](https://github.com/kaaek/Flavors)
+
 ## More on GitHub
 Further public repositories, described as on their GitHub pages:
 
-- **[Flavors](https://github.com/kaaek/Flavors)** (`Java`): web app that connects F&B brands to food bloggers: offer collaborations to creators for marketing campaigns, pay via escrow, and measure ROI instead of guessing it.
-- **[FastMCP-demo-server](https://github.com/kaaek/FastMCP-demo-server)** (`Python`): MCP server Python project consisting of general tools with varying levels of access and agency: query APIs, manage a SQLite db, and network operations for network and security research.
-- **[Card-Management-System](https://github.com/kaaek/Card-Management-System)** (`Java` `Spring Boot` `PostgreSQL`): backend-focused API-based Card Management System for a fin-tech company, managing Card, Account, and Transaction entities through a RESTful API.
-- **[Library-Management-System](https://github.com/kaaek/Library-Management-System)** (`Java` `Spring Boot`): Spring Boot microservice for a library with CRUD operations for books, authors, borrowers, and borrowing transactions, using DTOs, logging, and validation.
 - **[xv6-extended](https://github.com/kaaek/xv6-extended)** (`C`): extending xv6's functionality for CMPS 240 - Operating Systems at the American University of Beirut.
 - **[crnkey](https://github.com/kaaek/crnkey)** (`Python`): types course registration numbers (CRNs) with one keybind.
 - **[Elementary-Number-Theory-Cheatsheet](https://github.com/kaaek/Elementary-Number-Theory-Cheatsheet)** (`TeX`): a six-page cheat sheet spanning divisibility and GCD, congruences, CRT, Hensel's lemma, quadratic reciprocity, the Legendre and Jacobi symbols, sums of squares, Gaussian integers, quaternions, groups, primitive roots, continued fractions, and the Pell equation.

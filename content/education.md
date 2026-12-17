@@ -18,7 +18,7 @@ description: "Education of Khalil El Kaaki: Computer and Communications Engineer
 - DevSecOps & Infrastructure Automation: the [two-tier AWS project](/projects/#two-tier-aws-infrastructure).
 - Software Engineering: my testing work at Murex.
 - Computer Network Modelling & Optimization: my [vehicular communications research](/projects/#digital-twin-framework-with-rsu-failure-recovery-in-vehicular-networks).
-- Theoretical Foundations of Security and Privacy: my project [Website Fingerprinting on Tor, Measured in Bits](/projects/#website-fingerprinting-on-tor-measured-in-bits).
+- Theoretical Foundations of Security and Privacy: my project [Deep Fingerprinting in Bits](/projects/#deep-fingerprinting-in-bits-what-an-eavesdropper-gains-beyond-accuracy).
 - Quantum Computing: my project [Mutation Testing of Quantum Circuits](/projects/#mutation-testing-of-quantum-circuits).
 - Database Systems: my [Space Mission Control Data Warehouse](/projects/#space-mission-control-data-warehouse).
 
