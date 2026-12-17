@@ -14,7 +14,7 @@ summarylength = 30
 [params]
   title = "Khalil El Kaaki"
   author = "Khalil El Kaaki"
-  description = "Computer and Communications Engineering student at the American University of Beirut, graduating May 2027. I focus on cybersecurity, offensive security and the security of AI agents."
+  description = "Computer and Communications Engineering student at the American University of Beirut, graduating May 2027. I focus on offensive and AI security."
   keywords = "Khalil El Kaaki, computer engineering, AUB, software engineering, cybersecurity, AI agent security, MCP, portfolio"
   profilePicture = "images/profile.jpg"
   images = ["images/profile.jpg"]
