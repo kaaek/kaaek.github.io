@@ -13,7 +13,7 @@ description: "Experience of Khalil El Kaaki: teaching assistant for computer net
 `.NET` `C#` `MSTest` `NetArchTest.Rules` `Moq` `Entity Framework` `Jenkins`
 
 {{< reflection >}}
-I learned how to test code that depends on outside systems. Mocks and in-memory databases made the tests fast and repeatable. Keeping tests deterministic across 76 services was the main challenge. The work applies my Software Engineering course. Other developers rely on these tests, since they gate merges in the pipeline.
+I learned how to test code that depends on outside systems, using mocks and in-memory databases. Keeping tests deterministic across 76 services was the main challenge.
 {{< /reflection >}}
 
 ## Software Engineering Intern, areeba
@@ -26,7 +26,7 @@ I learned how to test code that depends on outside systems. Mocks and in-memory 
 `Java` `Spring Boot` `OpenFeign` `Microservices`
 
 {{< reflection >}}
-This internship lasted one month. It was my first software engineering experience ever, two years before my software engineering course at university. Learning Spring Boot directly in industry was an illuminating experience. I learned how services call each other and how an API change affects its callers. The OpenFeign work showed me that one service depends on the contract of another.
+This one-month internship was my first software engineering experience. I learned how services call each other and how an API change affects its callers.
 {{< /reflection >}}
 
 ## Teaching Assistant, Computer Networks
@@ -35,22 +35,22 @@ This internship lasted one month. It was my first software engineering experienc
 - I assist in the computer networks course. I started after I left my Murex internship.
 
 {{< reflection >}}
-This job lets me review the networking basics that my security work uses. It connects to my Computer Network Modelling & Optimization course, and to the network attacks I built in Ethical Hacking. I now see the material from the side of the students, which shows me which topics are hard to learn.
+This job lets me review the networking basics that my security work uses. I now see the material from the students' side, which shows me which topics are hard to learn.
 {{< /reflection >}}
 
 ## Vehicular Communications Research Assistant
 **American University of Beirut** · June 2026 – Present
 
-- Formulated a leader-assisted vehicular digital-twin synchronization model for roadside-unit (RSU) failure scenarios, jointly modeling age of information, scheduling, Shannon-capacity wireless links, CPU backlog, and accuracy constraints.
-- Built a Gymnasium-based simulator and reinforcement-learning training suite for TD3 and PPO continuous-control policies over an 80-dimensional observation space and 7-dimensional action space.
-- Designed a Monte Carlo evaluation protocol with multi-parameter sensitivity sweeps (vehicle count, bandwidth, task-arrival rate) to produce statistically defensible, generalizable results.
+- I am a co-author of a paper submitted to the 2027 IEEE Virtual Conference on Communications (VCC), Main Track. It proposes a framework where a leader vehicle replaces a failed roadside unit (RSU) in a digital-twin system. See [Projects](/projects/#digital-twin-framework-with-rsu-failure-recovery-in-vehicular-networks).
+- I built the simulator, the feasibility check and the first reinforcement-learning schedulers and baselines. These came before the final approach.
+- I ran sweeps over vehicle count, bandwidth and task-arrival rate to test how the schedulers behave.
 
-Code: [Roadside-Digital-Twin-TD3-Sync](https://github.com/kaaek/Roadside-Digital-Twin-TD3-Sync) on GitHub, a Python research codebase comparing reinforcement learning against heuristic baselines for vehicular digital-twin scheduling.
+Code: [Roadside-Digital-Twin-TD3-Sync](https://github.com/kaaek/Roadside-Digital-Twin-TD3-Sync) on GitHub.
 
-`Python` `Gymnasium` `Reinforcement Learning` `TD3` `PPO`
+`Python` `Gymnasium` `Reinforcement Learning` `Age of Information`
 
 {{< reflection >}}
-I learned that a model is only useful if its results hold when the inputs change. This is why I ran sweeps over vehicle count, bandwidth and task-arrival rate. The hardest part was the number of interacting variables in one model. The work draws on my Computer Network Modelling & Optimization course. A reader of the results needs to trust them, so I designed the evaluation for that reader.
+I learned that a model is only useful if its results hold when the inputs change, so I ran sweeps over vehicle count, bandwidth and task-arrival rate. The hardest part was the number of interacting variables in one model.
 {{< /reflection >}}
 
 ## Secretary, AUB Cryptography Club
@@ -60,7 +60,7 @@ I learned that a model is only useful if its results hold when the inputs change
 - I was the instructor of Linux 101. Over five sessions, I covered setting up a first Ubuntu virtual machine on VMware, using the shell, basic commands and text processing. I also covered managing daemons, jobs, users, groups and permissions. About 15 students attended each session on average.
 
 {{< reflection >}}
-The club puts me next to students who share my interest in security. The events cover both practice and policy. The Chat Control panel showed me that security choices also affect privacy and society.
+The club puts me next to students who share my interest in security. The Chat Control panel showed me that security choices also affect privacy and society.
 {{< /reflection >}}
 
 {{< gallery >}}
@@ -75,7 +75,7 @@ The club puts me next to students who share my interest in security. The events 
 - Proctored mock PSAT exams.
 
 {{< reflection >}}
-I learned to explain a topic at the level of a ninth grader. Teaching four classrooms showed me that students learn at different speeds. This skill now helps me in my teaching assistant role.
+I learned to explain a topic at the level of a ninth grader. Teaching four classrooms showed me that students learn at different speeds.
 {{< /reflection >}}
 
 ## Human-Centered Design Project Lead, SkillSaff
@@ -86,7 +86,7 @@ I learned to explain a topic at the level of a ninth grader. Teaching four class
 - Earned the social entrepreneurship diploma from the Ali Ghandour Center for Leadership, Diversity, and Civic Engagement (AGC) for this project. See [Education](/education/).
 
 {{< reflection >}}
-I learned to start from the needs of the students, not from my own ideas. Interviews with stakeholders shaped what we built. The students we served were the main perspective that mattered.
+I learned to start from the needs of the students, not from my own ideas. Interviews with stakeholders shaped what we built.
 {{< /reflection >}}
 
 {{< gallery >}}

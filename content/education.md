@@ -17,8 +17,10 @@ description: "Education of Khalil El Kaaki: Computer and Communications Engineer
 - Ethical Hacking I & II: my [final year project](/fyp/), the [Active Directory](/projects/#active-directory-ctf) and [Linux server](/projects/#linux-server-ctf) CTFs, and my [security tools](/projects/#offensive-security-tool-suite).
 - DevSecOps & Infrastructure Automation: the [two-tier AWS project](/projects/#two-tier-aws-infrastructure).
 - Software Engineering: my testing work at Murex.
-- Computer Network Modelling & Optimization: my vehicular communications research.
-- Theoretical Foundations of Security and Privacy: my course project on website fingerprinting against Tor users.
+- Computer Network Modelling & Optimization: my [vehicular communications research](/projects/#digital-twin-framework-with-rsu-failure-recovery-in-vehicular-networks).
+- Theoretical Foundations of Security and Privacy: my project [Website Fingerprinting on Tor, Measured in Bits](/projects/#website-fingerprinting-on-tor-measured-in-bits).
+- Quantum Computing: my project [Mutation Testing of Quantum Circuits](/projects/#mutation-testing-of-quantum-circuits).
+- Database Systems: my [Space Mission Control Data Warehouse](/projects/#space-mission-control-data-warehouse).
 
 ## High school
 

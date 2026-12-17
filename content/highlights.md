@@ -1,6 +1,6 @@
 ---
 title: "Highlights"
-description: "Highlights of Khalil El Kaaki's work: honors list, CTF engagements, security tools, research, Murex testing and the final year project."
+description: "Highlights of Khalil El Kaaki's work: honors list, CTF engagements, security tools, research, quantum and Tor projects, Murex testing and the final year project."
 ---
 
 ## Final year project on AI agent security
@@ -24,7 +24,13 @@ I took part in Lebanon CTF 2026, organized by Semicolon Academy. Our team ranked
 I wrote [Loki](https://github.com/kaaek/Loki-DNS-Spoofer) (ARP/DNS spoofing), [Icepick](https://github.com/kaaek/Icepick-Directory-Buster) (content discovery), [Strix](https://github.com/kaaek/Strix-Keylogger) (a keylogger for education) and [Mimir](https://github.com/kaaek/Mimir-Vulnerability-Scanner) (a web vulnerability scanner). I also wrote a [Pentesting Handbook](https://github.com/kaaek/Pentesting-Handbook).
 
 ## Vehicular digital-twin research
-As a research assistant, I built a simulator and a reinforcement-learning suite. The code is on [GitHub](https://github.com/kaaek/Roadside-Digital-Twin-TD3-Sync).
+As a research assistant, I am a co-author of a paper submitted to the 2027 IEEE Virtual Conference on Communications, Main Track. I built the simulator and the first schedulers. See [Projects](/projects/#digital-twin-framework-with-rsu-failure-recovery-in-vehicular-networks).
+
+## Mixed-basis mutants in quantum circuits
+We found 122 mutants that Z, X and Y measurements all miss. Only mixed settings catch them. See [the project](/projects/#mutation-testing-of-quantum-circuits).
+
+## Tor defenses measured in bits
+Walkie-Talkie halves the attack's accuracy, yet it hides at most 1.04 of 6.64 bits. See [the project](/projects/#website-fingerprinting-on-tor-measured-in-bits).
 
 ## Testing at Murex
 I shipped 1,495 unit and architecture tests across 76 backend .NET services. See [Experience](/experience/#software-engineering-intern-murex).

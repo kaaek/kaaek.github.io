@@ -9,9 +9,9 @@ My main focus is cybersecurity. I took two ethical hacking courses at AUB. We re
 
 My final year project is a No-Box Tool-Description Poisoning Attack on MCP for AI Agents. MCP is the Model Context Protocol, which AI agents use to call tools. We test whether a poisoned tool description can make an agent pick the attacker's tool. We hope to publish the result at a conference. Read more on the [FYP page](/fyp/).
 
-I also study security in theory. This term I am taking a graduate course on the theoretical foundations of security and privacy; my course project looks at website fingerprinting attacks on Tor users. In a quantum computing course, my project covers mutation testing for quantum circuits.
+I also study security in theory. This term I am taking a graduate course on the theoretical foundations of security and privacy; my project there measures, in bits, what website fingerprinting attacks learn about Tor users. See [Website Fingerprinting on Tor](/projects/#website-fingerprinting-on-tor-measured-in-bits). In a quantum computing course, my project covers [mutation testing for quantum circuits](/projects/#mutation-testing-of-quantum-circuits). In a database course, I built a [data warehouse](/projects/#space-mission-control-data-warehouse).
 
-I build software too. I interned as a software engineer at Murex and at areeba, where I used .NET, Spring Boot and Jenkins. I currently work as a teaching assistant for computer networks at AUB. I am also a research assistant on vehicular digital twins, and I am secretary of the AUB Cryptography Club.
+I build software too. I interned as a software engineer at Murex and at areeba, where I used .NET, Spring Boot and Jenkins. I currently work as a teaching assistant for computer networks at AUB. I am also a research assistant on vehicular digital twins, where I co-authored a submitted paper, and I am secretary of the AUB Cryptography Club.
 
 - [Highlights](/highlights/): my main achievements, with links
 - [FYP](/fyp/): my final year project

@@ -15,6 +15,9 @@ Python, C/C++, Java, C#, SQL, Bash, PowerShell
 ## Backend & DevOps
 .NET, Spring Boot, PostgreSQL, Docker, Jenkins CI/CD, Terraform, AWS
 
+## Data, Research & Quantum
+PyTorch, PennyLane, Gymnasium, information-theoretic bounds, PostgreSQL data warehousing and ETL, Metabase
+
 ## Languages
 English (Fluent), Arabic (Native)
 

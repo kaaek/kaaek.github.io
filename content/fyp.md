@@ -61,10 +61,5 @@ Our results do not show hijacking of unrelated tasks. They do not show that EPOS
 The project repositories are private for now. The public [FastMCP-demo-server](https://github.com/kaaek/FastMCP-demo-server) repository on my GitHub is a separate MCP server example. The [CV](/Khalil-El-Kaaki_CV.pdf) lists my other work.
 
 {{< reflection >}}
-
-I learned to separate what an attack controls from what it only observes. We enforce the no-box rules in code, so they must be exact. The hardest part was model dependence: the same description worked well on one model and poorly on another.
-
-This project connects to my Ethical Hacking courses and to the Software Engineering course. We use a threat model and a repeatable testbed, as in a penetration test. We state our limits next to our results, as a security report should.
-
-Other people have a stake here. Users who trust an agent could be harmed by a poisoned description. This is why our demo is harmless and labelled.
+I learned to separate what an attack controls from what it only observes, and we enforce the no-box rules in code. The hardest part was model dependence: the same description worked well on one model and poorly on another.
 {{< /reflection >}}

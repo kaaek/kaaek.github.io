@@ -1,6 +1,6 @@
 ---
 title: "Projects"
-description: "Projects by Khalil El Kaaki: Active Directory and Linux CTF engagements, an offensive security tool suite, two-tier AWS infrastructure with Terraform, and coursework and research code on GitHub."
+description: "Projects by Khalil El Kaaki: Active Directory and Linux CTF engagements, an offensive security tool suite, two-tier AWS infrastructure with Terraform, and quantum software testing, information-theoretic evaluation of Tor defenses, a data warehouse, vehicular research and code on GitHub."
 ---
 
 ## No-Box Tool-Description Poisoning on MCP
@@ -21,7 +21,7 @@ Apr 2026 – May 2026 · `Active Directory` `Kerberoasting` `BloodHound`
 *No public repository.*
 
 {{< reflection >}}
-I learned that a clear map of the domain beats guessing. BloodHound showed us the shortest path to Domain Admin. The hardest part was the standalone host, where several attack paths failed first. The work applies my Ethical Hacking courses and uses MITRE ATT&CK as a professional standard. Working in a team of four meant we shared findings and notes. A defender reading our report is the other perspective: the report must help them fix each step.
+BloodHound showed us the shortest path to Domain Admin, and that taught me a clear map beats guessing. A defender reads our report next, so it must help them fix each step.
 {{< /reflection >}}
 
 ## Offensive Security Tool Suite
@@ -34,7 +34,7 @@ May 2026 · `Python` `Scapy` `Playwright` `Threading`
 - Authored a penetration testing methodology handbook consolidating coursework and CTF engagement experience. [Pentesting-Handbook](https://github.com/kaaek/Pentesting-Handbook)
 
 {{< reflection >}}
-Writing the tools taught me how attacks work at the packet and protocol level. This comes from my Ethical Hacking courses. Strix could harm a real user, so I state that it is for educational use on your own devices. The ethics of such a tool matter as much as the code.
+Writing the tools taught me how attacks work at the packet and protocol level. Strix could harm a real user, so I state that it is for educational use on your own devices.
 {{< /reflection >}}
 
 ## Linux Server CTF
@@ -47,7 +47,7 @@ Nov 2025 – Dec 2025 · `Web Exploitation` `Privilege Escalation` `Linux`
 *No public repository.*
 
 {{< reflection >}}
-I learned to chain small weaknesses into one full compromise. The exposed credentials, the unchecked script input and the Docker group each looked minor alone. Writing the remediation report showed me the defender's side. The report ties to CVSS, a professional scoring standard, and it helps the server owner decide what to fix first.
+The exposed credentials, the unchecked script input and the Docker group each looked minor alone, and I learned to chain such weaknesses. Writing the remediation report showed me the defender's side.
 {{< /reflection >}}
 
 ## Two-Tier AWS Infrastructure
@@ -60,19 +60,92 @@ Mar 2026 · `Terraform` `AWS` `Nginx` `Node.js`
 [Source](https://github.com/kaaek/Terraform-Challenge)
 
 {{< reflection >}}
-I learned how to keep two environments identical in structure with the same Terraform code. The work applies my DevSecOps & Infrastructure Automation course. Least-privilege rules made setup slower, but they reduce the damage of one stolen credential. The other perspective is the operator, who needs the staging and production setups to behave the same.
+I learned to keep two environments identical by using the same Terraform code. Least-privilege rules made setup slower, but they limit the damage of one stolen credential.
 {{< /reflection >}}
 
-## Vehicular Digital-Twin Research
-June 2026 – Present · `Python` `Gymnasium` `TD3` `PPO`
+## Mutation Testing of Quantum Circuits
+Nov 2026 – Dec 2026 · `Python` `PennyLane` `Quantum Software Testing`
 
-Research done as a Research Assistant at AUB (see [Experience](/experience/)): a Python research codebase comparing reinforcement learning against heuristic baselines for vehicular digital-twin scheduling. [Source](https://github.com/kaaek/Roadside-Digital-Twin-TD3-Sync)
+- With a partner, I studied mutants of quantum circuits. A mutant is a copy of a circuit with one gate changed. A test kills a mutant when it sees a difference.
+- We built an exact classifier for 1,627 mutants of 10 circuits. It labels each mutant by the measurement settings that catch it. A setting picks X, Y or Z for each wire, which gives 540 settings in all.
+- Z measurements missed 447 of the 1,223 mutants that change the circuit (36.5%). X and Y recovered 325 of them.
+- 122 mutants looked like the original in Z, X and Y on every wire. Only mixed settings caught them, such as X on one wire and Y on another.
+- The key finding: the mixed-basis setting matters more than the shots predictor. At 100 shots per setting, the best mixed setting of each mutant reached 98.1% of the killable mutants. Z alone reached 60.7%.
+- We also predicted how many shots a test needs. The prediction was within a factor of two of the measured count in 98.9% of 32,691 cases.
+
+{{< figure-project src="quantum-mutant-classes.png" alt="Bar chart of mutants per circuit, split by the class of measurement that detects them" caption="Mutants per circuit, by the settings that catch them. The mixed-basis-only mutants sit in three circuits." >}}
+
+{{< figure-project src="quantum-setting-grid.png" alt="Grid showing the share of the 95 cluster-circuit mutants killed by each of 81 measurement settings" caption="Share of the 95 mixed-basis-only mutants in the four-qubit cluster circuit that each of the 81 settings kills." >}}
+
+All 122 mixed-basis-only mutants sit in three circuits: the cluster circuit (95), the GHZ circuit with a phase gate (18) and the Bell circuit with a phase gate (9). 120 of them come from the insert operator and 2 from the flip-angle operator. These counts only describe our data.
+
+I added these three circuits because we expected such mutants. So 122 is a count, not a rate. We used ideal circuits with no noise.
+
+The professor saw the mixed-basis result as the main finding. He asked us to extend the work toward a more qualitative study. It would ask which circuit types give mixed-basis mutants, and which mutation operators, such as insert and replace, make them appear. This is a future direction.
+
+[Source](https://github.com/kaaek/qmutation-impl)
+
+## Website Fingerprinting on Tor, Measured in Bits
+Nov 2026 – Dec 2026 · `Python` `PyTorch` `Information Theory` `Tor`
+
+- I measured how much an eavesdropper learns from encrypted Tor traffic. The eavesdropper sees only packet directions. The attack is Deep Fingerprinting, a neural network that guesses the visited site.
+- I argue that accuracy and precision are too optimistic for this question. They count exact hits, so they do not say how much information the trace gives away. I measure it in bits instead, with maximal leakage and Fano's inequality.
+- With 100 sites, 6.64 bits is the most an attacker can learn. In the closed world, the bounds were 6.57, 6.61 and 6.64 bits.
+- WTF-PAD hides almost nothing: the trace still gave at least 6.29 bits.
+- Walkie-Talkie cut the attack's accuracy to 49.27%, yet the trace still gave at least 5.60 bits. Of the two defenses I tested, it was the best, and it hid at most 1.04 of 6.64 bits.
+- In the open world, precision fell from 98.84% to 47.99% as unmonitored visits grew 100 times. Maximal leakage stayed at 6.64 bits.
+
+{{< figure-project src="tor-defended-leakage.png" alt="Bar chart of leakage bounds in bits for no defense, WTF-PAD, adaptive Walkie-Talkie and naive Walkie-Talkie, with a line at 6.64 bits" caption="Leakage bounds in bits for each defense. The Walkie-Talkie bars stay near 5.6 of 6.64 bits." >}}
+
+I built both defenses myself as approximations on packet directions without timestamps. They are not the original tools, so these numbers do not prove anything about the real defenses. A stronger attacker could only raise the lower bounds.
+
+[Source](https://github.com/kaaek/deep-fingerprinting-bits-of-accuracy)
+
+## Space Mission Control Data Warehouse
+Oct 2026 – Dec 2026 · `PostgreSQL` `SQL` `ETL` `Metabase` `pgAdmin`
+
+- With a partner, I designed and built a data warehouse for a space-agency database. It is plain SQL: no ETL tool and no import wizard.
+- The warehouse has two star schemas with 5 dimensions and 2 fact tables, for spacecraft telemetry and ground-station contact passes. Two data marts sit on top of it.
+- The ETL uses stored procedures. It handles slowly changing dimensions (Type 2), data-quality checks, a refresh load and a log. It also loads public daily sunspot numbers from NOAA/SILSO.
+- All 7 reconciliation checks matched between the source database and the warehouse.
+- Each mart has a read-only role, and I wrote 13 OLAP queries with ROLLUP, CUBE and window functions.
+- I built a Metabase dashboard on the operations mart and used pgAdmin to inspect and test the database.
+
+{{< figure-project src="dw-constellation.png" alt="Star-schema diagram with two fact tables, telemetry and contact pass, sharing four conformed dimensions" caption="Two fact tables share four conformed dimensions, so one query can combine telemetry and ground contacts." >}}
+
+{{< figure-project src="dw-star-telemetry.png" alt="Star schema for telemetry readings with date, time of day, orbit and spacecraft dimensions" caption="Star schema for telemetry readings." >}}
+
+{{< figure-project src="dw-star-contact.png" alt="Star schema for ground-station contact passes" caption="Star schema for contact passes." >}}
+
+{{< figure-project src="dw-mart-operations.png" alt="Data mart diagram with a daily telemetry fact table and spacecraft, date and orbit dimensions" caption="The operations data mart." >}}
+
+{{< figure-project src="dw-mart-communications.png" alt="Data mart diagram with a contact-pass fact table and spacecraft, date, time of day and ground-station dimensions" caption="The communications data mart." >}}
+
+{{< figure-project src="dw-dashboard.jpg" alt="Dark-theme Metabase executive dashboard with number cards and charts" caption="Metabase dashboard on the operations mart." >}}
+
+{{< figure-project src="dw-reconciliation.jpg" alt="pgAdmin result of the reconciliation view with seven rows, all marked MATCH" caption="Seven checks compare the source with the warehouse. All seven match once rejected rows are counted." >}}
+
+{{< figure-project src="dw-scd2-history.jpg" alt="pgAdmin query result showing old and new versions of spacecraft rows" caption="When a spacecraft changes status, the old row closes and a new one opens." >}}
+
+[Source](https://github.com/kaaek/Space-Mission-Control-Data-Warehouse)
+
+## Digital Twin Framework with RSU Failure Recovery in Vehicular Networks
+June 2026 – Present · `Python` `Gymnasium` `Reinforcement Learning` `Imitation Learning` `Age of Information`
+
+Research done as a Research Assistant at AUB (see [Experience](/experience/)). I am a co-author of a paper submitted to the 2027 IEEE Virtual Conference on Communications (VCC), Main Track.
+
+- A roadside unit (RSU) can fail, and then the digital twin of its zone gets no updates. In our framework, a leader vehicle takes over the role of the failed RSU. It polls sensors on other vehicles, processes the data on board and uploads it to the next working RSU.
+- We measure freshness with age of information. A mixed-integer linear program (MILP) gives the best schedule, but it needs future knowledge and takes minutes. We use it as a benchmark.
+- A model predictive control (MPC) scheduler re-solves the problem over a short window. A neural network learns to imitate it and decides in about 12 ms.
+- The learned scheduler stays within 1–3.5% of the MILP benchmark when samples are not scarce. It lowers the sum age of information by up to 47% against greedy baselines.
+- My part: I built the simulator, the feasibility check and the first reinforcement-learning schedulers and baselines. These came before the final approach.
+
+[Source](https://github.com/kaaek/Roadside-Digital-Twin-TD3-Sync)
 
 ## More on GitHub
 Further public repositories, described as on their GitHub pages:
 
 - **[Flavors](https://github.com/kaaek/Flavors)** (`Java`): web app that connects F&B brands to food bloggers: offer collaborations to creators for marketing campaigns, pay via escrow, and measure ROI instead of guessing it.
-- **[Space-Mission-Control-Data-Warehouse](https://github.com/kaaek/Space-Mission-Control-Data-Warehouse)** (`PL/pgSQL`): course project for Database Systems containing OLTP and OLAP databases for space agencies.
 - **[FastMCP-demo-server](https://github.com/kaaek/FastMCP-demo-server)** (`Python`): MCP server Python project consisting of general tools with varying levels of access and agency: query APIs, manage a SQLite db, and network operations for network and security research.
 - **[Card-Management-System](https://github.com/kaaek/Card-Management-System)** (`Java` `Spring Boot` `PostgreSQL`): backend-focused API-based Card Management System for a fin-tech company, managing Card, Account, and Transaction entities through a RESTful API.
 - **[Library-Management-System](https://github.com/kaaek/Library-Management-System)** (`Java` `Spring Boot`): Spring Boot microservice for a library with CRUD operations for books, authors, borrowers, and borrowing transactions, using DTOs, logging, and validation.
