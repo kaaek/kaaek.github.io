@@ -37,3 +37,12 @@
   .gallery--row { flex-wrap: wrap; }
   .gallery--row img, .gallery--row img:nth-child(2) { flex: 1 1 100%; width: 100%; }
 }
+.project-figure[style] { margin-left: auto; margin-right: auto; }
+.figure-row { display: flex; gap: 12px; align-items: flex-start; margin: 1.4em 0; }
+.figure-row .project-figure { flex: 1 1 0; min-width: 0; margin: 0; }
+.figure-row .project-figure img { max-height: 70vh; object-fit: contain; }
+.project-figure figcaption { font-size: 0.85em; }
+@media (max-width: 600px) {
+  .figure-row { flex-direction: column; }
+  .figure-row .project-figure { width: 100%; }
+}
